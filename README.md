@@ -1,4 +1,4 @@
-# IsonomiaBKO3-
+# IsonomiaBKO
 # 🛡️ Governança Operacional e Isonomia na 1ª Linha de Defesa
 
 Estudo de caso sobre como a falta de padronização na cobrança de metas (KPIs) e desvios de conduta na liderança impactam os controles internos em operações de atendimento de alta demanda.
